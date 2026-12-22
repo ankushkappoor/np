@@ -826,3 +826,94 @@ main {
     align-self: stretch;
   }
 }
+
+/* ---------- Accessibility & Focus ---------- */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* ---------- Better Buttons ---------- */
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* ---------- Better Project Cards ---------- */
+
+.card:focus-within {
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+
+/* ---------- Smooth Anchor Navigation ---------- */
+
+html {
+  scroll-padding-top: 80px;
+}
+
+/* ---------- Better Mobile Spacing ---------- */
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .hero {
+    padding: 56px 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.1rem, 10vw, 3rem);
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .section {
+    padding: 32px 0 48px;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .btn-row {
+    gap: 12px;
+  }
+
+  .btn {
+    padding: 12px 22px;
+  }
+
+  .page-header {
+    padding: 56px 0 32px;
+  }
+}
+
+/* ---------- Better Animation Accessibility ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
