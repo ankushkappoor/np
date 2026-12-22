@@ -1,5 +1,5 @@
 emailjs.init({
-    publicKey: "YOUR_PUBLIC_KEY"
+    publicKey: "ZVdBSkAvmghiIOxH_"
 });
 
 document.getElementById("contact-form")
@@ -8,8 +8,8 @@ document.getElementById("contact-form")
     event.preventDefault();
 
     emailjs.sendForm(
-        "YOUR_SERVICE_ID",
-        "YOUR_TEMPLATE_ID",
+        "service_livr5dl",
+        "template_e6c5jal",
         this
     )
     .then(() => {
